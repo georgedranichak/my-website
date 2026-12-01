@@ -2,7 +2,7 @@
 title: "Nonsense Poem (December 2024) - The Dotchings"
 date: 2026-11-05
 layout: layouts/base.njk
-permalink: /archive/the-dotchings/index.html
+permalink: /files/the-dotchings/index.html
 ---
 
 <link rel="stylesheet" href="/css/archive.css">
