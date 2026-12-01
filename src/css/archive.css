@@ -73,3 +73,8 @@ nav svg {
   height: 18px;
   stroke-width: 1.8px;
 }
+.poem {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin: 2rem 0;
+}
