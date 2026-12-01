@@ -1,3 +1,4 @@
+
 ---
 layout: layouts/base.njk
 permalink: "/archive.html"
@@ -5,7 +6,7 @@ title: "Project Archive"
 ---
 <link rel="stylesheet" href="/css/archive.css">
 
-<p class="muted">Click a project to view its full-page preview.</p>
+<p class="muted">Click a project to view its contents.</p>
 
 {% for section in archive.sections %}
   <h2 class="section-title">{{ section.title }}</h2>
@@ -14,7 +15,11 @@ title: "Project Archive"
       {% set slug = item.title | lower | replace(r/[^a-z0-9]+/g, "-") | replace(r/(^-|-$)/g, "") %}
       <article class="archive-card">
         <h2>{{ item.title }}</h2>
-        <a class="button-like" href="/archive/{{ slug }}/">Open</a>
+        {% if item.url %}
+          <a class="button-like" href="{{ item.url }}">Read</a>
+        {% else %}
+          <a class="button-like" href="/archive/{{ slug }}/">Open</a>
+        {% endif %}
       </article>
     {% endfor %}
   </div>
